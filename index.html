@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Positive Partnerships — 2026 Calendar of Important Dates</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #FAF7F2;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FFFCF7;
+  --text: #2C2420;
+  --text-mid: #5C534D;
+  --text-light: #8A827C;
+  --border: #E8E2DA;
+  --border-light: #F0EBE4;
+  --accent: #C4622D;
+  --accent-light: #F8EDE6;
+  --accent-dark: #9E4A1E;
+  --green: #3D7A54;
+  --green-light: #E8F3EC;
+  --blue: #3B6B8A;
+  --blue-light: #E6EFF5;
+  --purple: #7B5EA7;
+  --purple-light: #F0EBF7;
+  --gold: #B8860B;
+  --gold-light: #FDF6E3;
+  --rose: #B85564;
+  --rose-light: #FAEBED;
+  --teal: #2A8A7A;
+  --teal-light: #E4F5F2;
+  --slate: #5A6872;
+  --slate-light: #ECF0F3;
+  --now-glow: #C4622D22;
+  --soon-glow: #B8860B18;
+  --shadow-sm: 0 1px 3px rgba(44,36,32,0.06);
+  --shadow-md: 0 4px 12px rgba(44,36,32,0.08);
+  --shadow-lg: 0 8px 30px rgba(44,36,32,0.1);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+body {
+  font-family: 'Source Sans 3', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Subtle background texture */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at 20% 0%, #C4622D08 0%, transparent 50%),
+              radial-gradient(ellipse at 80% 100%, #3D7A5408 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding: 2.5rem 2rem 2rem;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF9F3 100%);
+  border-radius: 20px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--gold), var(--green), var(--blue), var(--purple), var(--rose));
+}
+
+header h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: var(--text);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.25rem;
+}
+
+header .subtitle {
+  font-size: 1rem;
+  color: var(--text-light);
+  font-weight: 400;
+}
+
+header .today-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  padding: 0.35rem 1rem;
+  background: var(--accent-light);
+  color: var(--accent-dark);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+header .today-badge .dot {
+  width: 6px; height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.5); }
+}
+
+/* ATTENTION BANNER */
+.attention-section {
+  margin-bottom: 2rem;
+}
+
+.attention-section h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-bottom: 0.75rem;
+  color: var(--accent-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.attention-cards {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.attention-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, #FFF 0%, var(--accent-light) 100%);
+  border: 1px solid #E8D5C8;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.attention-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.attention-card .att-date {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  white-space: nowrap;
+  min-width: 80px;
+}
+
+.attention-card .att-name {
+  font-weight: 600;
+  color: var(--text);
+  flex: 1;
+}
+
+.attention-card .att-status {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.att-status.now {
+  background: var(--accent);
+  color: white;
+}
+
+.att-status.soon {
+  background: var(--gold);
+  color: white;
+}
+
+.att-status.flagged {
+  background: var(--rose);
+  color: white;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 240px;
+  position: relative;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 0.65rem 1rem 0.65rem 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: white;
+  color: var(--text);
+  transition: all 0.2s;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.search-box svg {
+  position: absolute;
+  left: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px; height: 18px;
+  color: var(--text-light);
+}
+
+select, .filter-btn {
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.85rem;
+  background: white;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+select:focus, .filter-btn:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.filter-btn svg { width: 16px; height: 16px; }
+
+/* STATS BAR */
+.stats-bar {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: white;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  flex-wrap: wrap;
+}
+
+.stats-bar .stat { display: flex; align-items: center; gap: 0.35rem; }
+.stats-bar .stat strong { color: var(--text); font-weight: 700; }
+
+/* MONTH GROUPS */
+.month-group {
+  margin-bottom: 2rem;
+}
+
+.month-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  background: var(--bg);
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 1rem;
+}
+
+.month-header h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.month-header .month-count {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  background: var(--border-light);
+  border-radius: 10px;
+  color: var(--text-light);
+  font-weight: 600;
+}
+
+.month-header .month-line {
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+/* EVENT CARDS */
+.event-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  margin-bottom: 0.6rem;
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.event-card:hover {
+  border-color: var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.event-card.is-now {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF8F3 100%);
+  box-shadow: 0 0 0 1px var(--accent), 0 4px 16px var(--now-glow);
+}
+
+.event-card.is-soon {
+  border-color: var(--gold);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFFBF0 100%);
+  box-shadow: 0 0 0 1px var(--gold), 0 4px 16px var(--soon-glow);
+}
+
+.event-card.is-past {
+  opacity: 0.55;
+}
+
+.event-card.is-past .card-head { opacity: 0.8; }
+
+.event-card.is-done {
+  opacity: 0.45;
+}
+
+.event-card.is-done .event-name {
+  text-decoration: line-through;
+  text-decoration-color: var(--text-light);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.1rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.card-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--border);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: white;
+}
+
+.card-checkbox:hover { border-color: var(--green); }
+
+.card-checkbox.checked {
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.card-checkbox svg {
+  width: 14px; height: 14px;
+  color: white;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.card-checkbox.checked svg { opacity: 1; }
+
+.card-date {
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  min-width: 100px;
+  flex-shrink: 0;
+}
+
+.event-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  flex: 1;
+  color: var(--text);
+}
+
+.card-tags {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tag-first-nations { background: var(--accent-light); color: var(--accent-dark); }
+.tag-lgbtqia { background: var(--purple-light); color: var(--purple); }
+.tag-disability { background: var(--teal-light); color: var(--teal); }
+.tag-cultural { background: var(--blue-light); color: var(--blue); }
+.tag-national { background: var(--gold-light); color: var(--gold); }
+.tag-professional { background: var(--slate-light); color: var(--slate); }
+.tag-wellbeing { background: var(--rose-light); color: var(--rose); }
+.tag-autism { background: var(--green-light); color: var(--green); }
+
+.card-actions {
+  display: flex;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  width: 30px; height: 30px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  color: var(--text-light);
+}
+
+.icon-btn:hover {
+  background: var(--border-light);
+  color: var(--text);
+}
+
+.icon-btn.flagged {
+  color: var(--rose);
+  background: var(--rose-light);
+}
+
+.icon-btn svg { width: 16px; height: 16px; }
+
+.expand-arrow {
+  width: 24px; height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  color: var(--text-light);
+  flex-shrink: 0;
+}
+
+.event-card.expanded .expand-arrow {
+  transform: rotate(180deg);
+}
+
+/* EXPANDED DETAILS */
+.card-detail {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.event-card.expanded .card-detail {
+  max-height: 600px;
+}
+
+.detail-inner {
+  padding: 0 1.1rem 1.1rem 3.4rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.detail-row {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--text-light);
+  min-width: 100px;
+  flex-shrink: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding-top: 0.1rem;
+}
+
+.detail-value {
+  color: var(--text-mid);
+  line-height: 1.5;
+}
+
+.detail-value a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-decoration-color: var(--blue)44;
+  transition: text-decoration-color 0.2s;
+}
+
+.detail-value a:hover {
+  text-decoration-color: var(--blue);
+}
+
+.detail-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: white;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-mid);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.copy-btn:hover {
+  background: var(--text);
+  color: white;
+  border-color: var(--text);
+}
+
+.copy-btn.copied {
+  background: var(--green);
+  color: white;
+  border-color: var(--green);
+}
+
+.copy-btn svg { width: 14px; height: 14px; }
+
+/* STATUS BADGES */
+.status-now, .status-soon {
+  font-size: 0.7rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.status-now { background: var(--accent); color: white; }
+.status-soon { background: var(--gold); color: white; }
+
+/* EMPTY STATE */
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+}
+
+.empty-state svg { width: 48px; height: 48px; margin-bottom: 1rem; opacity: 0.4; }
+
+/* YEAR-LONG BANNER */
+.year-banner {
+  margin-bottom: 2rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, var(--accent-light) 0%, var(--gold-light) 100%);
+  border: 1px solid #E8D5C8;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.year-banner .yb-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.year-banner .yb-text strong {
+  display: block;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.year-banner .yb-text span {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .app { padding: 1rem; }
+  header h1 { font-size: 1.6rem; }
+  .controls { gap: 0.5rem; }
+  .search-box { min-width: 100%; }
+  .card-head { flex-wrap: wrap; gap: 0.5rem; padding: 0.75rem; }
+  .card-date { min-width: auto; }
+  .card-tags { order: 10; width: 100%; justify-content: flex-start; }
+  .detail-inner { padding-left: 0.75rem; }
+  .detail-row { flex-direction: column; gap: 0.15rem; }
+  .stats-bar { gap: 0.75rem; }
+  .attention-card { flex-wrap: wrap; }
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-light); }
+
+/* ANIMATIONS */
+.event-card {
+  animation: fadeIn 0.3s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Tooltip */
+.tooltip {
+  position: fixed;
+  background: var(--text);
+  color: white;
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.tooltip.show { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header>
+    <h1>Positive Partnerships</h1>
+    <div class="subtitle">2026 Calendar of Important Dates</div>
+    <div class="today-badge"><span class="dot"></span> <span id="todayLabel"></span></div>
+  </header>
+
+  <div class="attention-section" id="attentionSection">
+    <h2>&#9888;&#65039; Needs Your Attention</h2>
+    <div class="attention-cards" id="attentionCards"></div>
+  </div>
+
+  <div class="year-banner">
+    <div class="yb-icon">&#127760;</div>
+    <div class="yb-text">
+      <strong>2022–2032 UN International Decade of Indigenous Languages</strong>
+      <span>UNESCO initiative — ongoing through 2032</span>
+    </div>
+  </div>
+
+  <div class="controls">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input type="text" id="searchInput" placeholder="Search events, groups, team members...">
+    </div>
+    <select id="monthFilter">
+      <option value="">All months</option>
+      <option value="1">January</option><option value="2">February</option><option value="3">March</option>
+      <option value="4">April</option><option value="5">May</option><option value="6">June</option>
+      <option value="7">July</option><option value="8">August</option><option value="9">September</option>
+      <option value="10">October</option><option value="11">November</option><option value="12">December</option>
+    </select>
+    <select id="categoryFilter">
+      <option value="">All categories</option>
+      <option value="first-nations">First Nations</option>
+      <option value="lgbtqia">LGBTQIA+</option>
+      <option value="disability">Disability &amp; Accessibility</option>
+      <option value="cultural">Cultural &amp; Religious</option>
+      <option value="autism">Autism</option>
+      <option value="national">National Days</option>
+      <option value="professional">Professional</option>
+      <option value="wellbeing">Wellbeing</option>
+    </select>
+    <select id="teamFilter">
+      <option value="">All team members</option>
+    </select>
+    <button class="filter-btn" id="flaggedFilter">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+      Flagged
+    </button>
+    <button class="filter-btn" id="doneFilter">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+      Hide done
+    </button>
+  </div>
+
+  <div class="stats-bar" id="statsBar"></div>
+
+  <div id="eventList"></div>
+</div>
+
+<div class="tooltip" id="tooltip"></div>
+
+<script>
+const TODAY = new Date(2026, 2, 23); // March 23, 2026
+
+const EVENTS = [
+  { id:1, date:"26 Jan", startDate:new Date(2026,0,26), endDate:null, month:1, group:"All Australians", category:"first-nations", name:"Survival Day / Invasion Day / Australia Day", notes:"Many Indigenous Australians view this date as a commemoration of British colonisation and a time to acknowledge the survival of their cultures.", acknowledge:"First Nations team to email team about the date and what it means to First Nations peoples.", social:"", team:"Jay and Skye", links:[] },
+  { id:2, date:"13 Feb", startDate:new Date(2026,1,13), endDate:null, month:2, group:"All Australians", category:"first-nations", name:"Anniversary of the National Apology", notes:"This day marks the 2008 apology by the Australian Parliament to the Stolen Generations.", acknowledge:"National meeting and Weekly What's on", social:"", team:"FN Framework Working Group", links:[] },
+  { id:3, date:"16 Feb – 18 Mar", startDate:new Date(2026,1,16), endDate:new Date(2026,2,18), month:2, group:"Muslim", category:"cultural", name:"Ramadan", notes:"In the Islamic calendar, Muslims around the world fast from sunrise to sunset. Recognizes when the first verses of the Qur'an were revealed to the Prophet Muhammed.", acknowledge:"", social:"", team:"MEG", links:["https://www.alihsan.org.au/ramadan-2026-australia-guide"] },
+  { id:4, date:"17 Feb", startDate:new Date(2026,1,17), endDate:null, month:2, group:"Korean", category:"cultural", name:"Lunar New Year", notes:"", acknowledge:"", social:"", team:"MEG", links:[] },
+  { id:5, date:"17 Feb", startDate:new Date(2026,1,17), endDate:null, month:2, group:"Vietnamese", category:"cultural", name:"Lunar New Year (Tết Nguyên Đán)", notes:"Most important celebration in Vietnam. Time for family reunions, paying respect to ancestors, and wishing health, prosperity, and good fortune.", acknowledge:"", social:"", team:"MEG", links:[] },
+  { id:6, date:"17–21 Feb", startDate:new Date(2026,1,17), endDate:new Date(2026,1,21), month:2, group:"Chinese / East Asian", category:"cultural", name:"Chinese New Year", notes:"Various East and Southeast Asian cultures celebrate Lunar New Year. The Year of the Horse — time of adventure, courage and ambition.", acknowledge:"Emailed to team with information about the significance", social:"", team:"Pat", links:[] },
+  { id:7, date:"21 Feb", startDate:new Date(2026,1,21), endDate:null, month:2, group:"Non-dominant, minority & indigenous populations", category:"national", name:"International Mother Language Day", notes:"Underscores the role of language in promoting inclusion and achieving Sustainable Development Goals.", acknowledge:"", social:"", team:"", links:[] },
+  { id:8, date:"1 Mar", startDate:new Date(2026,2,1), endDate:null, month:3, group:"Disability", category:"disability", name:"International Wheelchair Day", notes:"Celebrate achievements of wheelchair users, access innovation.", acknowledge:"Weekly What's on", social:"", team:"", links:["https://iswp.org/international-wheelchair-day/"] },
+  { id:9, date:"8 Mar", startDate:new Date(2026,2,8), endDate:null, month:3, group:"All", category:"national", name:"International Women's Day", notes:"", acknowledge:"Weekly What's on", social:"", team:"Craig", links:[] },
+  { id:10, date:"19 Mar", startDate:new Date(2026,2,19), endDate:null, month:3, group:"All Australians", category:"first-nations", name:"National Close the Gap Day", notes:"", acknowledge:"National Meeting, Weekly What's On", social:"", team:"Michael", links:["https://closethegap.org.au/close-the-gap-day/"] },
+  { id:11, date:"16–22 Mar", startDate:new Date(2026,2,16), endDate:new Date(2026,2,22), month:3, group:"All Australians", category:"national", name:"Harmony Week", notes:"Celebrating diversity of cultures. Harmony Day 21 March. Also coincides with International Day for the Elimination of Racial Discrimination.", acknowledge:"Happiness Hackers — email/Teams thread", social:"", team:"Michael and Lynda", links:["https://www.harmony.gov.au/"] },
+  { id:12, date:"16–20 Mar", startDate:new Date(2026,2,16), endDate:new Date(2026,2,20), month:3, group:"Disability", category:"disability", name:"Neurodiversity Celebration Week", notes:"Same week as Harmony Week.", acknowledge:"Tie in with Harmony Week. Weekly What's on", social:"", team:"", links:["https://www.neurodiversityweek.com/"] },
+  { id:13, date:"20–21 Mar", startDate:new Date(2026,2,20), endDate:new Date(2026,2,21), month:3, group:"Indonesian + Muslims", category:"cultural", name:"Eid al-Fitr", notes:"Begins with takbiran — night of chanting praises to God. Thousands gather at Istiqlal Mosque for Salat Idul Fitri (Eid prayer).", acknowledge:"Pat to check with DTM if they'd like to share", social:"Post — a few lines of what this is; link to Indonesian DTM and resources", team:"Pat", links:[] },
+  { id:14, date:"31 Mar", startDate:new Date(2026,2,31), endDate:null, month:3, group:"LGBTQIA+", category:"lgbtqia", name:"International Transgender Day of Visibility", notes:"Celebrates rights of trans people, pride and awareness.", acknowledge:"Share link, highlight intersection with autism. Weekly What's on", social:"", team:"Renee", links:["https://lgbt-speakers.com/news/event-planning/transgender-day-of-visibility"] },
+  { id:15, date:"April (2 Apr)", startDate:new Date(2026,3,1), endDate:new Date(2026,3,30), month:4, group:"All Australians", category:"autism", name:"World Autism Understanding Month", notes:"Autism Understanding Day is 2nd April.", acknowledge:"Social media posts on the 2nd; throughout the month neurodivergent team/DTM share perspectives", social:"Post", team:"Lynda", links:[] },
+  { id:16, date:"6 Apr", startDate:new Date(2026,3,6), endDate:null, month:4, group:"Scottish", category:"cultural", name:"International Tartan Day", notes:"Celebrating Scottish heritage, dating back to 1782 with the repeal of the ban on tartan.", acknowledge:"Weekly What's on", social:"", team:"Michael", links:[] },
+  { id:17, date:"8 Apr", startDate:new Date(2026,3,8), endDate:null, month:4, group:"Japanese and Buddhists", category:"cultural", name:"Hana Matsuri (Flower Festival)", notes:"In Japan, Buddha's Birthday celebrated with flower displays at temples and cherry blossom viewing.", acknowledge:"Japanese DTM share something on Teams?", social:"Post with links to Japanese resources/team", team:"Pat", links:[] },
+  { id:18, date:"17 May", startDate:new Date(2026,4,17), endDate:null, month:5, group:"LGBTQIA+", category:"lgbtqia", name:"IDAHOBIT Day", notes:"International Day Against Discrimination — go rainbow for safer workplaces, schools and communities.", acknowledge:"Wednesday wellness option", social:"", team:"Renee", links:["https://www.idahobit.org.au/"] },
+  { id:19, date:"19 May", startDate:new Date(2026,4,19), endDate:null, month:5, group:"Accessibility", category:"disability", name:"Global Accessibility Awareness Day", notes:"Get everyone talking about online access and inclusion. How people with disability interact with websites, apps and digital environments.", acknowledge:"Review internal systems/website", social:"Post — Craig to share about AI webinars", team:"Craig", links:[] },
+  { id:20, date:"26 May", startDate:new Date(2026,4,26), endDate:null, month:5, group:"All Australians", category:"first-nations", name:"National Sorry Day", notes:"National Sorry Day — Reconciliation Australia", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:21, date:"27 May – 3 Jun", startDate:new Date(2026,4,27), endDate:new Date(2026,5,3), month:5, group:"All Australians", category:"first-nations", name:"National Reconciliation Week", notes:"Encourages Australians to learn about shared histories and reconciliation.", acknowledge:"First Nations Framework Working Group to plan communications for whole of May. Start thinking about NAIDOC.", social:"", team:"First Nations Working Group", links:[] },
+  { id:22, date:"27 May", startDate:new Date(2026,4,27), endDate:null, month:5, group:"All Australians", category:"first-nations", name:"Anniversary of the 1967 Referendum", notes:"Commemorates the successful referendum allowing Indigenous people to be counted in the census.", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:23, date:"3 Jun", startDate:new Date(2026,5,3), endDate:null, month:6, group:"All Australians", category:"first-nations", name:"Mabo Day", notes:"Celebrates the 1992 Mabo Decision which overturned terra nullius and recognised Native Title.", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:24, date:"20 Jun", startDate:new Date(2026,5,20), endDate:null, month:6, group:"All refugees", category:"national", name:"World Refugee Day", notes:"Honours refugees and celebrates the strength of people forced to flee.", acknowledge:"Interactive thread for team", social:"Post — supporting communities in language", team:"Lynda", links:[] },
+  { id:25, date:"June", startDate:new Date(2026,5,1), endDate:new Date(2026,5,30), month:6, group:"LGBTQIA+", category:"lgbtqia", name:"Pride Month", notes:"", acknowledge:"", social:"", team:"Renee", links:[] },
+  { id:26, date:"18 Jun", startDate:new Date(2026,5,18), endDate:null, month:6, group:"Autism", category:"autism", name:"Autistic Pride Day", notes:"Not for organisation to promote or run events.", acknowledge:"Possible option of amplifying autistic voices / giving 'control' of social media", social:"", team:"Ask autistic colleagues", links:[] },
+  { id:27, date:"5–12 Jul", startDate:new Date(2026,6,5), endDate:new Date(2026,6,12), month:7, group:"Aboriginal and Torres Strait Islander people", category:"first-nations", name:"NAIDOC Week", notes:"Celebrations honour the history, culture, and achievements of Aboriginal and Torres Strait Islander people.", acknowledge:"Highlight PP policy access to a day; a sharing day", social:"Post with link to FN resource/clip", team:"FN Framework", links:[] },
+  { id:28, date:"12 Jul", startDate:new Date(2026,6,12), endDate:null, month:7, group:"Aboriginal and Torres Strait Islander people", category:"first-nations", name:"The Aboriginal Flag Anniversary", notes:"The Aboriginal Flag, designed by Harold Thomas, was first flown in Victoria Square/Tarntanyangga, South Australia (1971).", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:29, date:"14 Jul", startDate:new Date(2026,6,14), endDate:null, month:7, group:"LGBTQIA+", category:"lgbtqia", name:"International Non-Binary People's Day", notes:"Falling between international men's and women's days — celebrates identity.", acknowledge:"Storytelling and visibility", social:"", team:"Renee", links:[] },
+  { id:30, date:"30 Jul", startDate:new Date(2026,6,30), endDate:null, month:7, group:"Everyone", category:"wellbeing", name:"International Day of Friendship", notes:"Friendship feels almost radical in its simplicity. It begins with a conversation, a shared moment, a willingness to see one another as fellow travellers.", acknowledge:"", social:"", team:"", links:[] },
+  { id:31, date:"4 Aug", startDate:new Date(2026,7,4), endDate:null, month:8, group:"Aboriginal and Torres Strait Islander people", category:"first-nations", name:"National Aboriginal & Torres Strait Islander Children's Day", notes:"Celebrates Indigenous children, importance of family and community.", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:32, date:"9 Aug", startDate:new Date(2026,7,9), endDate:null, month:8, group:"Indigenous peoples", category:"first-nations", name:"International Day of the World's Indigenous Peoples", notes:"Observed globally to promote and protect Indigenous rights.", acknowledge:"", social:"", team:"FN Framework", links:[] },
+  { id:33, date:"17 Aug", startDate:new Date(2026,7,17), endDate:null, month:8, group:"Indonesian", category:"cultural", name:"Indonesian Independence Day", notes:"Celebrates Indonesia's independence — Hari Merdeka.", acknowledge:"DTM happy to share", social:"", team:"Pat", links:[] },
+  { id:34, date:"23–29 Aug", startDate:new Date(2026,7,23), endDate:new Date(2026,7,29), month:8, group:"SLP", category:"professional", name:"Speech Pathology Week", notes:"Raising awareness of the role of speech pathologists.", acknowledge:"Share snippet of 'looking after your voice' session?", social:"Post — link to Communication module/webinar", team:"Lynda", links:[] },
+  { id:35, date:"28 Aug", startDate:new Date(2026,7,28), endDate:null, month:8, group:"Gender diversity", category:"lgbtqia", name:"Wear it Purple Day", notes:"", acknowledge:"Look at ordering a pack for PL workshop", social:"Post — link to autism?", team:"Lynda", links:["https://www.wearitpurple.org/"] },
+  { id:36, date:"2 Sep", startDate:new Date(2026,8,2), endDate:null, month:9, group:"All", category:"first-nations", name:"Indigenous Literacy Day", notes:"Promotes improved literacy resources and celebrates Indigenous stories and languages.", acknowledge:"Email a few dates", social:"", team:"FN Framework", links:[] },
+  { id:37, date:"10 Sep", startDate:new Date(2026,8,10), endDate:null, month:9, group:"All Australians", category:"wellbeing", name:"R U OK? Day", notes:"Research found those regularly asked 'are you OK?' report increased wellbeing.", acknowledge:"Happiness Hackers run something. National monthly meeting", social:"Post — link to autistic community relevance", team:"Michael/Lynda", links:["https://www.ruok.org.au/ruok-any-day-resources"] },
+  { id:38, date:"13 Sep", startDate:new Date(2026,8,13), endDate:null, month:9, group:"All", category:"first-nations", name:"Anniversary of UN Declaration on Rights of Indigenous People", notes:"", acknowledge:"Teams or email — compile dates", social:"", team:"FN Framework", links:[] },
+  { id:39, date:"26 Sep", startDate:new Date(2026,8,26), endDate:null, month:9, group:"Teachers' assistants", category:"professional", name:"National Teacher Aide Appreciation Week", notes:"", acknowledge:"Ask WS to film appreciation messages for TAs", social:"Post", team:"Lynda", links:[] },
+  { id:40, date:"4–12 Oct", startDate:new Date(2026,9,4), endDate:new Date(2026,9,12), month:10, group:"Everyone", category:"wellbeing", name:"Mental Health Week", notes:"", acknowledge:"Social media — intersection with various groups; positive mindset card", social:"Post", team:"Jen", links:["https://www.mentalhealthaustralia.org.au/"] },
+  { id:41, date:"21 Oct", startDate:new Date(2026,9,21), endDate:null, month:10, group:"LGBTQIA+", category:"lgbtqia", name:"International Pronouns Day", notes:"", acknowledge:"", social:"", team:"", links:[] },
+  { id:42, date:"14 Oct", startDate:new Date(2026,9,14), endDate:null, month:10, group:"Allied health", category:"professional", name:"Allied Health Professionals Day", notes:"", acknowledge:"", social:"Post — value of allied health with autistic young people", team:"", links:[] },
+  { id:43, date:"24 Oct", startDate:new Date(2026,9,24), endDate:null, month:10, group:"Everyone", category:"national", name:"United Nations Day", notes:"Reminder of the UN's mission for peace, security, and cooperation.", acknowledge:"", social:"", team:"", links:[] },
+  { id:44, date:"27 Oct", startDate:new Date(2026,9,27), endDate:null, month:10, group:"OTs", category:"professional", name:"World OT Day", notes:"'Occupational Therapy for All' theme.", acknowledge:"", social:"Post — highlighting Jess and Bec", team:"Lynda", links:[] },
+  { id:45, date:"30 Oct", startDate:new Date(2026,9,30), endDate:null, month:10, group:"Teachers", category:"professional", name:"World Teacher Day", notes:"", acknowledge:"", social:"Post — mention PL/attendance numbers", team:"Lynda", links:[] },
+  { id:46, date:"2nd week Nov", startDate:new Date(2026,10,9), endDate:new Date(2026,10,15), month:11, group:"LGBTQIA+", category:"lgbtqia", name:"Transgender Awareness Week", notes:"", acknowledge:"", social:"", team:"", links:[] },
+  { id:47, date:"8 Nov", startDate:new Date(2026,10,8), endDate:null, month:11, group:"Indian", category:"cultural", name:"Deepavali / Diwali", notes:"Festival of Lights — celebrates the victory of good over evil, light over darkness.", acknowledge:"", social:"Post — link to Indian language resources", team:"MEG", links:[] },
+  { id:48, date:"3 Dec", startDate:new Date(2026,11,3), endDate:null, month:12, group:"Disability", category:"disability", name:"International Day of Persons with Disabilities", notes:"IDPwD aligns with Australia's Disability Strategy 2021–31.", acknowledge:"Social media, share at F2F or monthly Zoom", social:"Link with digital team for wider post", team:"Lynda", links:["https://www.idpwd.com.au/"] },
+  { id:49, date:"10 Dec", startDate:new Date(2026,11,10), endDate:null, month:12, group:"All humans", category:"national", name:"Human Rights Day", notes:"Adopted Universal Declaration of Human Rights in 1948.", acknowledge:"", social:"", team:"", links:[] },
+];
+
+const MONTH_NAMES = ['','January','February','March','April','May','June','July','August','September','October','November','December'];
+
+const CATEGORY_LABELS = {
+  'first-nations': 'First Nations',
+  'lgbtqia': 'LGBTQIA+',
+  'disability': 'Disability',
+  'cultural': 'Cultural',
+  'national': 'National',
+  'professional': 'Professional',
+  'wellbeing': 'Wellbeing',
+  'autism': 'Autism'
+};
+
+// State
+let state = {
+  done: JSON.parse(localStorage.getItem('pp-cal-done') || '{}'),
+  flagged: JSON.parse(localStorage.getItem('pp-cal-flagged') || '{}'),
+  search: '',
+  month: '',
+  category: '',
+  team: '',
+  showFlagged: false,
+  hideDone: false,
+  expanded: {}
+};
+
+function save() {
+  localStorage.setItem('pp-cal-done', JSON.stringify(state.done));
+  localStorage.setItem('pp-cal-flagged', JSON.stringify(state.flagged));
+}
+
+function daysBetween(a, b) {
+  return Math.floor((b - a) / (1000 * 60 * 60 * 24));
+}
+
+function getStatus(ev) {
+  const start = ev.startDate;
+  const end = ev.endDate || ev.startDate;
+  const daysToStart = daysBetween(TODAY, start);
+  const daysToEnd = daysBetween(TODAY, end);
+
+  if (daysToStart <= 0 && daysToEnd >= 0) return 'now';
+  if (daysToStart > 0 && daysToStart <= 7) return 'soon';
+  if (daysToEnd < 0) return 'past';
+  return 'future';
+}
+
+function getTeamMembers() {
+  const members = new Set();
+  EVENTS.forEach(ev => {
+    if (ev.team) {
+      ev.team.split(/[,&\/]| and /).map(t => t.trim()).filter(Boolean).forEach(t => members.add(t));
+    }
+  });
+  return [...members].sort();
+}
+
+function matchesTeam(ev, team) {
+  if (!team) return true;
+  return ev.team && ev.team.toLowerCase().includes(team.toLowerCase());
+}
+
+function matchesSearch(ev, q) {
+  if (!q) return true;
+  const s = q.toLowerCase();
+  return [ev.name, ev.group, ev.notes, ev.acknowledge, ev.social, ev.team, ev.date]
+    .some(f => f && f.toLowerCase().includes(s));
+}
+
+function renderAttention() {
+  const section = document.getElementById('attentionSection');
+  const container = document.getElementById('attentionCards');
+
+  const items = EVENTS.filter(ev => {
+    const status = getStatus(ev);
+    const isFlagged = state.flagged[ev.id];
+    return (status === 'now' || status === 'soon' || isFlagged) && !state.done[ev.id];
+  }).sort((a, b) => {
+    const sa = getStatus(a) === 'now' ? 0 : getStatus(a) === 'soon' ? 1 : 2;
+    const sb = getStatus(b) === 'now' ? 0 : getStatus(b) === 'soon' ? 1 : 2;
+    if (sa !== sb) return sa - sb;
+    return a.startDate - b.startDate;
+  });
+
+  if (items.length === 0) {
+    section.style.display = 'none';
+    return;
+  }
+
+  section.style.display = '';
+  container.innerHTML = items.map(ev => {
+    const status = getStatus(ev);
+    const isFlagged = state.flagged[ev.id];
+    let badge = '';
+    if (status === 'now') badge = '<span class="att-status now">Happening Now</span>';
+    else if (status === 'soon') badge = '<span class="att-status soon">This Week</span>';
+    if (isFlagged && status !== 'now' && status !== 'soon') badge = '<span class="att-status flagged">Flagged</span>';
+    return `<div class="attention-card" onclick="scrollToEvent(${ev.id})">
+      <span class="att-date">${ev.date}</span>
+      <span class="att-name">${ev.name}</span>
+      ${badge}
+    </div>`;
+  }).join('');
+}
+
+function renderEvents() {
+  const list = document.getElementById('eventList');
+  const filtered = EVENTS.filter(ev => {
+    if (state.search && !matchesSearch(ev, state.search)) return false;
+    if (state.month && ev.month !== parseInt(state.month)) return false;
+    if (state.category && ev.category !== state.category) return false;
+    if (state.team && !matchesTeam(ev, state.team)) return false;
+    if (state.showFlagged && !state.flagged[ev.id]) return false;
+    if (state.hideDone && state.done[ev.id]) return false;
+    return true;
+  });
+
+  // Group by month
+  const groups = {};
+  filtered.forEach(ev => {
+    const m = ev.month;
+    if (!groups[m]) groups[m] = [];
+    groups[m].push(ev);
+  });
+
+  // Stats
+  const total = filtered.length;
+  const done = filtered.filter(e => state.done[e.id]).length;
+  const nowCount = filtered.filter(e => getStatus(e) === 'now').length;
+  const soonCount = filtered.filter(e => getStatus(e) === 'soon').length;
+  document.getElementById('statsBar').innerHTML = `
+    <div class="stat">Showing <strong>${total}</strong> events</div>
+    <div class="stat"><strong>${done}</strong> completed</div>
+    <div class="stat"><strong>${nowCount}</strong> happening now</div>
+    <div class="stat"><strong>${soonCount}</strong> coming this week</div>
+  `;
+
+  if (total === 0) {
+    list.innerHTML = `<div class="empty-state">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M8 15s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+      <p>No events match your filters</p>
+    </div>`;
+    return;
+  }
+
+  let html = '';
+  const months = Object.keys(groups).map(Number).sort((a,b) => a - b);
+
+  months.forEach(m => {
+    const evs = groups[m];
+    html += `<div class="month-group">
+      <div class="month-header">
+        <h3>${MONTH_NAMES[m]}</h3>
+        <span class="month-count">${evs.length}</span>
+        <div class="month-line"></div>
+      </div>`;
+
+    evs.forEach((ev, i) => {
+      const status = getStatus(ev);
+      const isDone = state.done[ev.id];
+      const isFlagged = state.flagged[ev.id];
+      const isExpanded = state.expanded[ev.id];
+
+      let classes = 'event-card';
+      if (status === 'now' && !isDone) classes += ' is-now';
+      else if (status === 'soon' && !isDone) classes += ' is-soon';
+      else if (status === 'past') classes += ' is-past';
+      if (isDone) classes += ' is-done';
+      if (isExpanded) classes += ' expanded';
+
+      let statusBadge = '';
+      if (status === 'now' && !isDone) statusBadge = '<span class="status-now">Now</span>';
+      else if (status === 'soon' && !isDone) statusBadge = '<span class="status-soon">Soon</span>';
+
+      const hasDetails = ev.notes || ev.acknowledge || ev.social || ev.team || ev.links.length > 0;
+
+      const linksHtml = ev.links.map(l => `<a href="${l}" target="_blank" rel="noopener">${l.replace(/https?:\/\/(www\.)?/, '').split('/')[0]}</a>`).join(', ');
+
+      let detailHtml = '';
+      if (hasDetails) {
+        detailHtml = `<div class="card-detail"><div class="detail-inner">`;
+        if (ev.group) detailHtml += `<div class="detail-row"><span class="detail-label">Group</span><span class="detail-value">${ev.group}</span></div>`;
+        if (ev.notes) detailHtml += `<div class="detail-row"><span class="detail-label">Notes</span><span class="detail-value">${ev.notes}</span></div>`;
+        if (ev.acknowledge) detailHtml += `<div class="detail-row"><span class="detail-label">Action</span><span class="detail-value">${ev.acknowledge}</span></div>`;
+        if (ev.social) detailHtml += `<div class="detail-row"><span class="detail-label">Social</span><span class="detail-value">${ev.social}</span></div>`;
+        if (ev.team) detailHtml += `<div class="detail-row"><span class="detail-label">Team</span><span class="detail-value">${ev.team}</span></div>`;
+        if (ev.links.length) detailHtml += `<div class="detail-row"><span class="detail-label">Links</span><span class="detail-value">${linksHtml}</span></div>`;
+        detailHtml += `<div class="detail-actions">
+          <button class="copy-btn" onclick="event.stopPropagation(); copyEvent(${ev.id}, this)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            Copy for What's On
+          </button>
+        </div></div></div>`;
+      }
+
+      html += `<div class="${classes}" id="event-${ev.id}" style="animation-delay:${i * 0.03}s">
+        <div class="card-head" onclick="toggleExpand(${ev.id})">
+          <div class="card-checkbox ${isDone ? 'checked' : ''}" onclick="event.stopPropagation(); toggleDone(${ev.id})">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <span class="card-date" style="color: var(--${getCategoryColor(ev.category)})">${ev.date}</span>
+          <span class="event-name">${ev.name}</span>
+          ${statusBadge}
+          <span class="tag tag-${ev.category}">${CATEGORY_LABELS[ev.category]}</span>
+          <div class="card-actions">
+            <button class="icon-btn ${isFlagged ? 'flagged' : ''}" onclick="event.stopPropagation(); toggleFlag(${ev.id})" title="${isFlagged ? 'Remove flag' : 'Flag for attention'}">
+              <svg viewBox="0 0 24 24" fill="${isFlagged ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+            </button>
+          </div>
+          ${hasDetails ? `<div class="expand-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>` : ''}
+        </div>
+        ${detailHtml}
+      </div>`;
+    });
+
+    html += '</div>';
+  });
+
+  list.innerHTML = html;
+}
+
+function getCategoryColor(cat) {
+  const map = {
+    'first-nations': 'accent',
+    'lgbtqia': 'purple',
+    'disability': 'teal',
+    'cultural': 'blue',
+    'national': 'gold',
+    'professional': 'slate',
+    'wellbeing': 'rose',
+    'autism': 'green'
+  };
+  return map[cat] || 'text-mid';
+}
+
+function toggleDone(id) {
+  state.done[id] = !state.done[id];
+  save();
+  render();
+}
+
+function toggleFlag(id) {
+  state.flagged[id] = !state.flagged[id];
+  save();
+  render();
+}
+
+function toggleExpand(id) {
+  state.expanded[id] = !state.expanded[id];
+  renderEvents();
+}
+
+function scrollToEvent(id) {
+  state.expanded[id] = true;
+  renderEvents();
+  setTimeout(() => {
+    const el = document.getElementById('event-' + id);
+    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, 100);
+}
+
+function copyEvent(id, btn) {
+  const ev = EVENTS.find(e => e.id === id);
+  if (!ev) return;
+  let text = `${ev.name}\n`;
+  text += `Date: ${ev.date}\n`;
+  if (ev.group) text += `Group: ${ev.group}\n`;
+  if (ev.notes) text += `Notes: ${ev.notes}\n`;
+  if (ev.acknowledge) text += `Action: ${ev.acknowledge}\n`;
+  if (ev.social) text += `Social Media: ${ev.social}\n`;
+  if (ev.team) text += `Team: ${ev.team}\n`;
+  if (ev.links.length) text += `Links: ${ev.links.join(', ')}\n`;
+
+  navigator.clipboard.writeText(text).then(() => {
+    btn.classList.add('copied');
+    btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Copied!`;
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg> Copy for What's On`;
+    }, 2000);
+  });
+}
+
+function populateTeamFilter() {
+  const sel = document.getElementById('teamFilter');
+  getTeamMembers().forEach(t => {
+    const opt = document.createElement('option');
+    opt.value = t;
+    opt.textContent = t;
+    sel.appendChild(opt);
+  });
+}
+
+function render() {
+  renderAttention();
+  renderEvents();
+}
+
+// Setup
+function init() {
+  const d = TODAY;
+  const opts = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+  document.getElementById('todayLabel').textContent = 'Today is ' + d.toLocaleDateString('en-AU', opts);
+
+  populateTeamFilter();
+
+  document.getElementById('searchInput').addEventListener('input', e => {
+    state.search = e.target.value;
+    render();
+  });
+
+  document.getElementById('monthFilter').addEventListener('change', e => {
+    state.month = e.target.value;
+    render();
+  });
+
+  document.getElementById('categoryFilter').addEventListener('change', e => {
+    state.category = e.target.value;
+    render();
+  });
+
+  document.getElementById('teamFilter').addEventListener('change', e => {
+    state.team = e.target.value;
+    render();
+  });
+
+  document.getElementById('flaggedFilter').addEventListener('click', e => {
+    state.showFlagged = !state.showFlagged;
+    e.currentTarget.classList.toggle('active', state.showFlagged);
+    render();
+  });
+
+  document.getElementById('doneFilter').addEventListener('click', e => {
+    state.hideDone = !state.hideDone;
+    e.currentTarget.classList.toggle('active', state.hideDone);
+    render();
+  });
+
+  // Auto-scroll to current month
+  render();
+  setTimeout(() => {
+    const nowCard = document.querySelector('.is-now') || document.querySelector('.is-soon');
+    if (nowCard) nowCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, 400);
+}
+
+init();
+</script>
+</body>
+</html>
